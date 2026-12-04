@@ -1,0 +1,16 @@
+.vs/
+**/*.vcxproj.user
+**/bin/
+**/obj/
+**/build/
+**/build-*.log
+*.pdb
+*.ilk
+*.obj
+**/dist/
+**/research/*.bin
+**/research/*.bin.json
+ERP/tools/Generate MyPlugin.bat
+ERP/tools/package.ps1
+Amazing/tools/Generate MyPlugin.bat
+Amazing/tools/package.ps1

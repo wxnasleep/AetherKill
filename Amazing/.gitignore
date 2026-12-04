@@ -1,0 +1,12 @@
+.vs/
+*.vcxproj.user
+obj/
+bin/
+build/
+build-*.log
+research/*.bin
+research/*.bin.json
+*.pdb
+*.ilk
+*.obj
+dist/
