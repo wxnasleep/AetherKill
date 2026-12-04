@@ -6,7 +6,7 @@
 
 Нужны Visual Studio 2022 с компонентом «Разработка классических приложений на C++», Windows SDK и [Plugin-SDK](https://github.com/DK22Pac/plugin-sdk).
 
-Укажите путь к Plugin-SDK в `PLUGIN_SDK_DIR` или передайте его MSBuild:
+Укажите путь к Plugin-SDK в переменной среды `PLUGIN_SDK_DIR`:
 
 ```bat
 set PLUGIN_SDK_DIR=D:\CODING\PLUGIN-SDK
